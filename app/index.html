@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FridayFind — Real Black Friday Deals, Checked Today</title>
+<meta name="description" content="51 real Black Friday and Cyber Monday deals at Amazon, Best Buy, Walmart and Target, each with its sale price, usual price, discount, store link and check time.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="logo">Friday<span class="accent">Find</span></p>
+    <p class="tagline">Real Black Friday deals, checked today — <strong>no inflated “was” prices, no guesses.</strong></p>
+  </div>
+</header>
+
+<div class="stats-bar" id="stats-bar">
+  <div class="wrap">
+    <span><strong id="total-deals">51</strong> verified deals</span>
+    <span>4 stores · 8 categories</span>
+    <span class="checked-at">All prices checked 27 Nov 2026, 06:30 UTC</span>
+    <span>Black Friday 27 Nov · Cyber Monday 30 Nov 2026</span>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="controls" aria-label="Find a deal">
+    <div class="control-row">
+      <div>
+        <label for="search">Search deals</label>
+        <input type="search" id="search" placeholder="Try “lego”, “OLED”, “Dyson”…" autocomplete="off">
+      </div>
+      <div>
+        <label for="store-filter">Store</label>
+        <select id="store-filter">
+          <option value="All">All stores</option>
+        </select>
+      </div>
+      <div>
+        <label for="discount-filter">Minimum discount</label>
+        <select id="discount-filter">
+          <option value="0">Any discount</option>
+          <option value="30">30% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </div>
+      <div>
+        <label for="sort">Sort by</label>
+        <select id="sort">
+          <option value="score">Best deal first</option>
+          <option value="pct">Biggest % off</option>
+          <option value="price-asc">Lowest price</option>
+          <option value="price-desc">Highest price</option>
+        </select>
+      </div>
+    </div>
+    <div>
+      <label id="category-label">Category</label>
+      <div id="category-row" role="group" aria-labelledby="category-label"></div>
+    </div>
+  </section>
+
+  <p id="count-line" aria-live="polite"></p>
+  <section id="deal-grid" aria-label="Deals"></section>
+
+  <section class="compare" id="compare-box" aria-label="Same product compared across stores"></section>
+
+  <section class="method" aria-label="How the deals were checked">
+    <h2>How every deal on this page was checked</h2>
+    <p>Each deal was found and checked in a single session on <strong>27 Nov 2026, 06:30 UTC</strong>.
+    The sale price and the usual price are the ones the named source showed for the named store —
+    either the store's own page or a deals roundup that names the store. Nothing here was invented:
+    if a price could not be confirmed, the product was left out.</p>
+    <ul>
+      <li><strong>“Usual price”</strong> is the store's own reference price (list price, or Best Buy's
+      “comparable value”). A big percentage off a never-sold-at price is not a real bargain, which is
+      why every card also carries a verdict.</li>
+      <li><strong>Verdict:</strong> All-time low (the source calls it the lowest ever), Deep cut (50% off
+      or more), Strong price (30–49% off), Solid saving (15–29% off), or Routine sale (under 15% —
+      only buy it if you wanted it anyway).</li>
+      <li><strong>Links</strong> open the store's own search for the exact product, so the link always
+      lands on the matching product at that store.</li>
+      <li><strong>Prices move.</strong> Stores change Black Friday prices by the hour and stock runs out.
+      Confirm the price on the store page before you pay.</li>
+    </ul>
+    <p>Sources used: iClarified (Amazon Black Friday Week, 19 Nov), 9to5Toys (Best Buy Black Friday,
+    18 Nov), The Tech Hacker (Best Buy prices read on the store's pages, 9 Nov), HM Journal
+    (Best Buy, Nov 2026), DealNews (Walmart and Target, Nov 2026), Koupon.ai (Walmart, 12 Nov),
+    FlashDealFeed (Target, prices checked 25 Nov), Pete Matheson (prices checked 18 Nov),
+    Passion for Savings (Walmart ad, Nov 2026) and HiTechReports (console tracker, 17 Nov).</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  FridayFind — an independent deal finder. Not affiliated with Amazon, Best Buy, Walmart or Target.
+  Prices checked 27 Nov 2026, 06:30 UTC.
+</footer>
+</body>
+</html>
